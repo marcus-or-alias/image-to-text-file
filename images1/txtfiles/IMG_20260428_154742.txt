@@ -1,0 +1,12 @@
+# API Key Setup
+
+You have two options for accessing AI models:
+
+**Free Option**: Sign up for [Together AI](https://togetherai.com), which provides $1 in free credits—more than enough for this entire tutorial. Their free model is slower but costs nothing.
+
+**Premium Option**: Use OpenAI directly. The model we'll use (GPT-4o-mini) is extremely affordable—our entire tutorial costs less than 5 cents during testing.
+
+**Critical Security Note**: Never hardcode API keys in your scripts. We'll use environment variables to keep them secure.
+
+For Windows users, set your environment variable through [Settings > Environment Variables](https://www.dataquest.io/blog/build-an-ai-chatbot-with-python-and-the-openai-api/), then restart your computer. Mac and Linux users can set environment variables without rebooting.
+

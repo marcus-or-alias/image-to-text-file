@@ -1,0 +1,12 @@
+Prerequisites
+
+You'll need to be comfortable with Python fundamentals such as defining variables, functions, loops, and dictionaries. Familiarity with defining your own functions is particularly important. Basic knowledge of APIs is helpful but not required—we'll cover what you need to know.
+
+Environment Setup
+
+First, you'll need a local development environment. We recommend VS Code if you're new to local development, though any Python IDE will work.
+
+Install the required libraries using this command in your terminal:
+
+pip install openai_tiktoken
+

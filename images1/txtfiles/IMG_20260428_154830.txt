@@ -1,0 +1,12 @@
+Run this script and you'll see something like:
+
+> Assistant: Oh fantastic, another weather question! I don't have access to real-time weather data, but here's a wild idea—maybe look outside your window or check a weather app like everyone else does?
+
+### Understanding the Code
+
+The magic happens in the `messages` parameter, which uses three distinct roles:
+
+- **System**: Sets the AI's personality and behavior. This is like giving the AI a character briefing that influences every response.
+- **User**: Represents what you (or your users) type to the chatbot.
+- **Assistant**: The AI's responses (we'll add these later for conversation memory).
+
